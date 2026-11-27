@@ -4,15 +4,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Монтажная</title>
         <item>
-            <title>1.4</title>
-            <pubDate>Fri, 27 Nov 2026 22:54:19 +0500</pubDate>
-            <sparkle:version>5</sparkle:version>
-            <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+            <title>1.5</title>
+            <pubDate>Sat, 28 Nov 2026 00:31:34 +0500</pubDate>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/Tweine/montazhnaya-releases/releases/download/v1.4/Montazhnaya-1.4-5.zip" length="193261461" type="application/octet-stream" sparkle:edSignature="FCTgWZCYF9puII/1Xni2umxnsyJS7TjxOObMJVWAbSb9qVmCkaUG0A3twwkkgWxedDU9rMdFo+znrv6YlZtiAA=="></enclosure>
+            <description sparkle:format="plain-text"><![CDATA[Таймлайн с покадровым масштабом, перетаскиванием клипов, маркерами и звуковой волной.
+Добавлены фильтры, видеоэффекты и цветокоррекция для файла или фрагмента.
+]]></description>
+            <enclosure url="https://github.com/Tweine/montazhnaya-releases/releases/download/v1.5/Montazhnaya-1.5-7.zip" length="193661643" type="application/octet-stream" sparkle:edSignature="GSQK3SY0L75Q3WrlPTtUp3I5AB1OZwhLk0c2tj43ibPNsURzZ4rn84+xvuzNPEdLXH9Ii/66s5vypPoo7HUCAA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: LAmA9HpKjYLqZCSCyibk12eJ7VswTLhCYBQNXWbo/HFNZ14hQDNVqcnDD7tt+fBUVqq7Ba7NBqYWGZ4qf3rTDA==
-length: 1060
+edSignature: tAwAxDZ/VFRoV38+fW5PZ7SHfvVkTZLV+7Pj/aTD87GE6bbwZRguNIsSFyGaV0XdHaQ0HsEfD83cd8kI78nQBQ==
+length: 1436
 -->
