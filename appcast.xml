@@ -4,22 +4,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Монтажная</title>
         <item>
-            <title>1.13</title>
-            <pubDate>Sat, 28 Nov 2026 23:53:40 +0500</pubDate>
-            <sparkle:version>20</sparkle:version>
-            <sparkle:shortVersionString>1.13</sparkle:shortVersionString>
+            <title>1.14</title>
+            <pubDate>Sun, 29 Nov 2026 01:58:36 +0500</pubDate>
+            <sparkle:version>21</sparkle:version>
+            <sparkle:shortVersionString>1.14</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[- Автосубтитры в обычных проектах. Речь распознаётся локально, бегущая строка движется по таймкодам слов. Доступны все десять стилей.
-- Выбор реплики на таймлайне. Текст, начало и конец редактируются отдельно для каждого фрагмента.
-- Реплики можно перетаскивать, обрезать и разрезать на таймлайне. Правки автосубтитров следуют за видео при монтаже.
-- В обычном проекте бегущую строку можно перетащить прямо в предпросмотре и настроить её ширину. Положение и размер сохраняются в MP4.
-- Кнопка «Разрезать» применяется к выбранной реплике или клипу в позиции курсора.
-
+            <description sparkle:format="plain-text"><![CDATA[- Щелчок по видео в предпросмотре показывает инструменты кадрирования выбранного клипа.
+- Щелчок по бегущей строке показывает инструменты перемещения и редактирования субтитров.
+- Щелчок по пустому месту скрывает инструменты «Правки в кадре». Выбор работает и в шаблоне «Экран и камера».
+- Подписанное обновление для macOS на Apple Silicon и Intel.
 ]]></description>
-            <enclosure url="https://github.com/Tweine/montazhnaya-releases/releases/download/v1.13/Montazhnaya-1.13-20.zip" length="199135615" type="application/octet-stream" sparkle:edSignature="C+n90jF8VsuVcVOnhOeJyS43Yo/csfCLMyf48+mbXHTUbrPfsMYUlEsBGl+cWuD3vtsRC7uUhZm4CBaICiQuBA=="></enclosure>
+            <enclosure url="https://github.com/Tweine/montazhnaya-releases/releases/download/v1.14/Montazhnaya-1.14-21.zip" length="199187757" type="application/octet-stream" sparkle:edSignature="t1m8B2+GZ5L9bRlDsSBAg5Sj46aCSMh6fJOaC1z/vMpURk59Rptb6RYNFSKOLgPTD8AvAe8Uq3Dq9cfl3WhFDA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: iwKqnrdrbMiPv2CmPC7ogZvepBtr1TWo0UJKs0ZuQDUiRhpbdvxKh/nf7fCdKuOF8+yuDJx+WEhuK7LtLt/KDQ==
-length: 2177
+edSignature: m8AVD7NkrLsGB12lJqfRZ7r7jf/3IFXszjcJX0sNz9QDw3RoibgIGBjELyKSt7EFcQlcVJQATrucZcsROgYcDQ==
+length: 1763
 -->
