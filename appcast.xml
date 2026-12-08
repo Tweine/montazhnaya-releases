@@ -4,6 +4,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Монтажная</title>
         <item>
+            <title>1.31</title>
+            <pubDate>Wed, 09 Dec 2026 01:24:22 +0500</pubDate>
+            <sparkle:version>40</sparkle:version>
+            <sparkle:shortVersionString>1.31</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text">- Автоматическая проверка обновлений каждый час.
+- Sparkle может подготовить обновление в фоновом режиме во время монтажа и обработки видео. Установка ждёт выхода из приложения или завершения текущей задачи при перезапуске.
+
+Для macOS 13 и новее. Apple Silicon и Intel. Сборка 40.</description>
+            <enclosure url="https://github.com/Tweine/montazhnaya-releases/releases/download/v1.31/Montazhnaya-1.31-40.zip" length="203607325" type="application/octet-stream" sparkle:edSignature="h1+XyMEJzT/krGhtv2eVWPBOhwOxmXUVNWYCK1xW2rdMEhJ2h3khwA5q7JQ3HBh7RNot1ZkQdwQi4ARk0do5BQ=="></enclosure>
+        </item>
+        <item>
             <title>1.30</title>
             <pubDate>Tue, 08 Dec 2026 21:30:27 +0500</pubDate>
             <sparkle:version>39</sparkle:version>
@@ -33,6 +45,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: KDTJeOL993uV1PICjNUoR+G9lZGNqQX1nJJwnSC+ECQ3kOdM658qQm9Yg+O9unA34U2ynZz/M33kFuVAmqZRAQ==
-length: 3438
+edSignature: HtZS5bwDhrStIzO5PbZbfb2+4Ber2gX3UL/qi4fAM4vO2hNN8ar0i+gR0aPk5zpmejOmLgDa362/UIDKescKBg==
+length: 4610
 -->
