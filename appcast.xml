@@ -4,6 +4,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Монтажная</title>
         <item>
+            <title>1.30</title>
+            <pubDate>Tue, 08 Dec 2026 21:30:27 +0500</pubDate>
+            <sparkle:version>39</sparkle:version>
+            <sparkle:shortVersionString>1.30</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text">- При перетаскивании начало и конец фрагмента притягиваются к краям соседних фрагментов.
+- В обычном проекте на любую монтажную дорожку можно поместить видео, звук или субтитры.
+- При наложении фрагментов на одной дорожке редактор добавляет соседний слой в выбранный момент.
+
+Для macOS 13 и новее. Apple Silicon и Intel. Сборка 39.</description>
+            <enclosure url="https://github.com/Tweine/montazhnaya-releases/releases/download/v1.30/Montazhnaya-1.30-39.zip" length="203583167" type="application/octet-stream" sparkle:edSignature="tyoV9E+H+5vEyKYMiKy/Bz91zJd4bXYSiLf2i5p3/jHVzLFLZj6b/0egiasJlARreHnAch+RD+ZYsCZt8PASCw=="></enclosure>
+        </item>
+        <item>
             <title>1.18</title>
             <pubDate>Sun, 29 Nov 2026 23:14:33 +0500</pubDate>
             <sparkle:version>25</sparkle:version>
@@ -20,6 +33,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: lj4XGb3aAvdo7oHt7GKFBRCFNVWJMj1TxwTSYP8VFN5yHgbDyrVtNDCA2tdK1cperbT4an1elSjjLBPZJrcoCQ==
-length: 2168
+edSignature: KDTJeOL993uV1PICjNUoR+G9lZGNqQX1nJJwnSC+ECQ3kOdM658qQm9Yg+O9unA34U2ynZz/M33kFuVAmqZRAQ==
+length: 3438
 -->
