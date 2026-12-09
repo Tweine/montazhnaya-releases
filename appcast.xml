@@ -4,6 +4,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Монтажная</title>
         <item>
+            <title>1.32</title>
+            <pubDate>Wed, 09 Dec 2026 05:11:15 +0500</pubDate>
+            <sparkle:version>41</sparkle:version>
+            <sparkle:shortVersionString>1.32</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text">- Импорт и экспорт шаблонов цветокоррекции в формате .montagepreset, совместимом с Windows.
+- В файле шаблона сохраняются параметры коррекции, кривые, уровни и сила коррекции.
+- При повторном импорте шаблон сохраняется под отдельным именем.
+
+Для macOS 13 и новее, Apple Silicon и Intel. Сборка 41.</description>
+            <enclosure url="https://github.com/Tweine/montazhnaya-releases/releases/download/v1.32/Montazhnaya-1.32-41.zip" sparkle:edSignature="3lLGHmf7Q7Q3+0G+pnekd67EhPsK12GwhEVD9uhkkD8ifZdmWCef946bHcqjJkqQDxypoQ9AXjBFq/qcBBNRBg==" length="203614197" type="application/octet-stream" />
+        </item>
+        <item>
             <title>1.31</title>
             <pubDate>Wed, 09 Dec 2026 01:24:22 +0500</pubDate>
             <sparkle:version>40</sparkle:version>
@@ -45,6 +58,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: HtZS5bwDhrStIzO5PbZbfb2+4Ber2gX3UL/qi4fAM4vO2hNN8ar0i+gR0aPk5zpmejOmLgDa362/UIDKescKBg==
-length: 4610
+edSignature: xv6vuhHZ4aDKG6anuCY9Gypoi5sBrnU2eRfxTw2lQO58GOQv6LKG92mIJWlyoBuCiJqPP/BYawfv5OObVUUACA==
+length: 5786
 -->
